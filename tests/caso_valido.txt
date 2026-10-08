@@ -1,0 +1,22 @@
+// Programa de prueba sin errores léxicos
+int limite = 100;
+float precio = 12.5;
+string mensaje = "Hola mundo";
+
+/* Comentario
+   de varias líneas */
+int suma(int a, int b) {
+    return a + b * 2 - 1 / 3;
+}
+
+while (limite >= 0) {
+    if (precio == 12.5) {
+        limite = limite - 1;
+    } else {
+        precio = precio + 1.0;
+    }
+    if (limite != 50) { limite = limite; }
+    if (limite < 10) { limite = 10; }
+    if (limite > 90) { limite = 90; }
+    if (limite <= 5) { limite = 5; }
+}
